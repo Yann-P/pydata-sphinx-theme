@@ -6,13 +6,15 @@ html {
   // base font size - applied at body/html level
   --pst-font-size-base: 1rem;
 
-  // heading font sizes based on a medium contrast type scale
+  // heading font sizes based on a medium contrast type scale, shifted down by
+  // one step so that headings do not overwhelm the body text
   // - see: https://github.com/Quansight-Labs/czi-scientific-python-mgmt/issues/97#issuecomment-2310531483
-  --pst-font-size-h1: 2.625rem;
-  --pst-font-size-h2: 2.125rem;
-  --pst-font-size-h3: 1.75rem;
-  --pst-font-size-h4: 1.5rem;
-  --pst-font-size-h5: 1.25rem;
+  // h5 and h6 share the body font size: h6 is told apart by its muted color
+  --pst-font-size-h1: 2.125rem;
+  --pst-font-size-h2: 1.75rem;
+  --pst-font-size-h3: 1.5rem;
+  --pst-font-size-h4: 1.25rem;
+  --pst-font-size-h5: 1rem;
   --pst-font-size-h6: 1rem;
 
   // smaller than heading font sizes
